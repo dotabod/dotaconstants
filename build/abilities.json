@@ -10021,13 +10021,7 @@
       {
         "key": "multi_spawn",
         "header": "MULTI SPAWN:",
-        "value": [
-          "0",
-          "0",
-          "0",
-          "0",
-          "1"
-        ],
+        "value": "1",
         "generated": true
       },
       {
@@ -10038,12 +10032,6 @@
           "0",
           "1"
         ],
-        "generated": true
-      },
-      {
-        "key": "additional_charges_after_max_level",
-        "header": "ADDITIONAL CHARGES AFTER MAX LEVEL:",
-        "value": "5",
         "generated": true
       },
       {
@@ -10067,10 +10055,7 @@
       {
         "key": "max_charges",
         "header": "MAX CHARGES:",
-        "value": [
-          "5",
-          "10"
-        ],
+        "value": "10",
         "generated": true
       }
     ],
@@ -10111,19 +10096,7 @@
       {
         "key": "explosion_type",
         "header": "EXPLOSION TYPE:",
-        "value": [
-          "1",
-          "1",
-          "2",
-          "2",
-          "3"
-        ],
-        "generated": true
-      },
-      {
-        "key": "additional_charges_after_max_level",
-        "header": "ADDITIONAL CHARGES AFTER MAX LEVEL:",
-        "value": "5",
+        "value": "3",
         "generated": true
       },
       {
@@ -10147,10 +10120,7 @@
       {
         "key": "max_charges",
         "header": "MAX CHARGES:",
-        "value": [
-          "5",
-          "10"
-        ],
+        "value": "10",
         "generated": true
       }
     ],
@@ -10201,12 +10171,6 @@
         "generated": true
       },
       {
-        "key": "additional_charges_after_max_level",
-        "header": "ADDITIONAL CHARGES AFTER MAX LEVEL:",
-        "value": "5",
-        "generated": true
-      },
-      {
         "key": "abilitycastrange",
         "header": "CAST RANGE:",
         "value": "1200",
@@ -10227,10 +10191,7 @@
       {
         "key": "max_charges",
         "header": "MAX CHARGES:",
-        "value": [
-          "5",
-          "10"
-        ],
+        "value": "10",
         "generated": true
       }
     ],
@@ -35644,7 +35605,7 @@
       "250",
       "375"
     ],
-    "cd": "100",
+    "cd": "80",
     "img": "/apps/dota2/images/dota_react/abilities/dark_seer_wall_of_replica.png"
   },
   "dark_seer_quick_wit": {
@@ -42739,7 +42700,10 @@
   "ursa_maul": {
     "dname": "Maul",
     "is_innate": true,
-    "behavior": "Passive",
+    "behavior": [
+      "Passive",
+      "Hidden"
+    ],
     "desc": "Ursa gains bonus damage equal to a percentage of his Current HP.",
     "attrib": [
       {
