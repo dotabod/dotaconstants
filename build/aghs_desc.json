@@ -1512,6 +1512,18 @@
     "shard_new_skill": false
   },
   {
+    "hero_name": "npc_dota_hero_bex",
+    "hero_id": 150,
+    "has_scepter": true,
+    "scepter_desc": "Bex calls upon the powers of the Dark Old Ones to summon a massive uncontrollable tentacle. The tentacle slams down in a line, dealing damage, applying Madness, and briefly slowing enemies.",
+    "scepter_skill_name": "Tendril from Beyond",
+    "scepter_new_skill": true,
+    "has_shard": true,
+    "shard_desc": "Bex & Bogg Shuggoth release a Cosmic Horror for every 300 barrier they lose during The Howling Mass.",
+    "shard_skill_name": "The Howling Mass",
+    "shard_new_skill": false
+  },
+  {
     "hero_name": "npc_dota_hero_largo",
     "hero_id": 155,
     "has_scepter": true,

@@ -52035,6 +52035,18 @@
         "header": "ONE TOOLTIP:",
         "value": "1",
         "generated": true
+      },
+      {
+        "key": "multicast_radius",
+        "header": "MULTICAST RADIUS:",
+        "value": "600",
+        "generated": true
+      },
+      {
+        "key": "ability_draft_multicast_delay",
+        "header": "ABILITY DRAFT MULTICAST DELAY:",
+        "value": "0.6",
+        "generated": true
       }
     ],
     "lore": "Despite being largely incapacitated by his IQ, the Ogre Magi's success in battle is attributed to pure skill.",
@@ -70121,7 +70133,10 @@
   "mars_dauntless": {
     "dname": "Dauntless",
     "is_innate": true,
-    "behavior": "Passive",
+    "behavior": [
+      "Passive",
+      "Hidden"
+    ],
     "desc": "Mars gets more HP Regen the more he is outnumbered by enemy heroes in 900 radius.",
     "attrib": [
       {
@@ -72838,7 +72853,10 @@
   "dawnbreaker_break_of_dawn": {
     "dname": "Break of Dawn",
     "is_innate": true,
-    "behavior": "Passive",
+    "behavior": [
+      "Passive",
+      "Hidden"
+    ],
     "desc": "Whenever the sun comes out, Dawnbreaker gains bonus base damage and vision that decreases throughout the course of the day. If Dawnbreaker causes the day these bonuses are at full power for the entirety of that daytime.",
     "attrib": [
       {
@@ -77299,6 +77317,12 @@
         "generated": true
       },
       {
+        "key": "high_damage_speech_threshold",
+        "header": "HIGH DAMAGE SPEECH THRESHOLD:",
+        "value": "70",
+        "generated": true
+      },
+      {
         "key": "abilitycastrange",
         "header": "CAST RANGE:",
         "value": "800",
@@ -77436,6 +77460,1155 @@
       }
     ],
     "img": "/apps/dota2/images/dota_react/abilities/largo_encore.png"
+  },
+  "bex_shriek": {
+    "dname": "Shriek of Shuggoth",
+    "behavior": [
+      "Point Target",
+      "AOE"
+    ],
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "target_team": "Enemy",
+    "target_type": [
+      "Hero",
+      "Basic"
+    ],
+    "attrib": [
+      {
+        "key": "projectile_count",
+        "header": "PROJECTILE COUNT:",
+        "value": "20",
+        "generated": true
+      },
+      {
+        "key": "projectile_speed",
+        "header": "PROJECTILE SPEED:",
+        "value": "1500",
+        "generated": true
+      },
+      {
+        "key": "projectile_width_start",
+        "header": "PROJECTILE WIDTH START:",
+        "value": "80",
+        "generated": true
+      },
+      {
+        "key": "projectile_width_end",
+        "header": "PROJECTILE WIDTH END:",
+        "value": "300",
+        "generated": true
+      },
+      {
+        "key": "damage",
+        "header": "DAMAGE:",
+        "value": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "generated": true
+      },
+      {
+        "key": "damage_per_second_tooltip",
+        "header": "DAMAGE PER SECOND TOOLTIP:",
+        "value": [
+          "50",
+          "100",
+          "150",
+          "200"
+        ],
+        "generated": true
+      },
+      {
+        "key": "madness",
+        "header": "MADNESS:",
+        "value": "4",
+        "generated": true
+      },
+      {
+        "key": "madness_per_second_tooltip",
+        "header": "MADNESS PER SECOND TOOLTIP:",
+        "value": "20",
+        "generated": true
+      },
+      {
+        "key": "projectile_vision",
+        "header": "PROJECTILE VISION:",
+        "value": "200",
+        "generated": true
+      },
+      {
+        "key": "turn_rate",
+        "header": "TURN RATE:",
+        "value": "70",
+        "generated": true
+      },
+      {
+        "key": "permanent_radial_shriek",
+        "header": "PERMANENT RADIAL SHRIEK:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "radial_blast_penalty",
+        "header": "RADIAL BLAST PENALTY:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "radial_blast_speed",
+        "header": "RADIAL BLAST SPEED:",
+        "value": "750",
+        "generated": true
+      },
+      {
+        "key": "radial_blast_radius",
+        "header": "RADIAL BLAST RADIUS:",
+        "value": "550",
+        "generated": true
+      },
+      {
+        "key": "radial_blast_wave_thickness",
+        "header": "RADIAL BLAST WAVE THICKNESS:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "shuffle_parameter_blend_per_second",
+        "header": "SHUFFLE PARAMETER BLEND PER SECOND:",
+        "value": "3",
+        "generated": true
+      }
+    ],
+    "mc": [
+      "100",
+      "110",
+      "120",
+      "130"
+    ],
+    "cd": [
+      "21",
+      "18",
+      "15",
+      "12"
+    ],
+    "img": "/apps/dota2/images/dota_react/abilities/bex_shriek.png"
+  },
+  "bex_shriek_stop": {
+    "dname": "Stop Shriek",
+    "behavior": [
+      "No Target",
+      "Hidden",
+      "Instant Cast"
+    ],
+    "attrib": [],
+    "cd": "0.5",
+    "img": "/apps/dota2/images/dota_react/abilities/bex_shriek_stop.png"
+  },
+  "bex_howling_mass": {
+    "dname": "The Howling Mass",
+    "behavior": "No Target",
+    "dmg_type": "Magical",
+    "dispellable": "No",
+    "attrib": [
+      {
+        "key": "transform_duration",
+        "header": "TRANSFORM DURATION:",
+        "value": "0.5",
+        "generated": true
+      },
+      {
+        "key": "duration",
+        "header": "DURATION:",
+        "value": [
+          "12",
+          "13",
+          "14"
+        ],
+        "generated": true
+      },
+      {
+        "key": "shield_base",
+        "header": "SHIELD BASE:",
+        "value": [
+          "600",
+          "1200",
+          "1800"
+        ],
+        "generated": true
+      },
+      {
+        "key": "status_resistance",
+        "header": "STATUS RESISTANCE:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "slow_resistance",
+        "header": "SLOW RESISTANCE:",
+        "value": "100",
+        "generated": true
+      },
+      {
+        "key": "max_velocity",
+        "header": "MAX VELOCITY:",
+        "value": "550",
+        "generated": true
+      },
+      {
+        "key": "constant_movement_force",
+        "header": "CONSTANT MOVEMENT FORCE:",
+        "value": "500",
+        "generated": true
+      },
+      {
+        "key": "tentacle_cooldown",
+        "header": "TENTACLE COOLDOWN:",
+        "value": "0.3",
+        "generated": true
+      },
+      {
+        "key": "tentacle_min_distance",
+        "header": "TENTACLE MIN DISTANCE:",
+        "value": "300",
+        "generated": true
+      },
+      {
+        "key": "tentacle_max_distance",
+        "header": "TENTACLE MAX DISTANCE:",
+        "value": "800",
+        "generated": true
+      },
+      {
+        "key": "tentacle_duration",
+        "header": "TENTACLE DURATION:",
+        "value": "3",
+        "generated": true
+      },
+      {
+        "key": "tentacle_pull_delay",
+        "header": "TENTACLE PULL DELAY:",
+        "value": "0.2",
+        "generated": true
+      },
+      {
+        "key": "tentacle_strength_ramp_time",
+        "header": "TENTACLE STRENGTH RAMP TIME:",
+        "value": "0.4",
+        "generated": true
+      },
+      {
+        "key": "tentacle_spring_k",
+        "header": "TENTACLE SPRING K:",
+        "value": "5",
+        "generated": true
+      },
+      {
+        "key": "tentacle_initial_rest_length_mult",
+        "header": "TENTACLE INITIAL REST LENGTH MULT:",
+        "value": "0.25",
+        "generated": true
+      },
+      {
+        "key": "resistance_coefficient",
+        "header": "RESISTANCE COEFFICIENT:",
+        "value": "0.0100",
+        "generated": true
+      },
+      {
+        "key": "resistance_coefficient_while_engorging",
+        "header": "RESISTANCE COEFFICIENT WHILE ENGORGING:",
+        "value": "0.0800",
+        "generated": true
+      },
+      {
+        "key": "resistance_power",
+        "header": "RESISTANCE POWER:",
+        "value": "2",
+        "generated": true
+      },
+      {
+        "key": "mass_while_engorging",
+        "header": "MASS WHILE ENGORGING:",
+        "value": "8",
+        "generated": true
+      },
+      {
+        "key": "break_distance",
+        "header": "BREAK DISTANCE:",
+        "value": "425",
+        "generated": true
+      },
+      {
+        "key": "horror_release_interval",
+        "header": "HORROR RELEASE INTERVAL:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "horror_release_threshold",
+        "header": "HORROR RELEASE THRESHOLD:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "knockback_self_duration",
+        "header": "KNOCKBACK SELF DURATION:",
+        "value": "0.3",
+        "generated": true
+      },
+      {
+        "key": "knockback_self_distance",
+        "header": "KNOCKBACK SELF DISTANCE:",
+        "value": "200",
+        "generated": true
+      },
+      {
+        "key": "knockback_self_height",
+        "header": "KNOCKBACK SELF HEIGHT:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "damage_tick_rate",
+        "header": "DAMAGE TICK RATE:",
+        "value": "0.25",
+        "generated": true
+      },
+      {
+        "key": "damage_per_second",
+        "header": "DAMAGE PER SECOND:",
+        "value": [
+          "100",
+          "140",
+          "180"
+        ],
+        "generated": true
+      },
+      {
+        "key": "damage_radius",
+        "header": "DAMAGE RADIUS:",
+        "value": "250",
+        "generated": true
+      },
+      {
+        "key": "madness_per_second",
+        "header": "MADNESS PER SECOND:",
+        "value": [
+          "18",
+          "20",
+          "22"
+        ],
+        "generated": true
+      },
+      {
+        "key": "tree_destroy_radius",
+        "header": "TREE DESTROY RADIUS:",
+        "value": "250",
+        "generated": true
+      },
+      {
+        "key": "permanent_radial_shriek",
+        "header": "PERMANENT RADIAL SHRIEK:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "model_scale_animate_time",
+        "header": "MODEL SCALE ANIMATE TIME:",
+        "value": "0.2",
+        "generated": true
+      }
+    ],
+    "mc": [
+      "200",
+      "275",
+      "350"
+    ],
+    "cd": [
+      "110",
+      "100",
+      "90"
+    ],
+    "img": "/apps/dota2/images/dota_react/abilities/bex_howling_mass.png"
+  },
+  "bex_engorge": {
+    "dname": "Engorge",
+    "behavior": [
+      "No Target",
+      "Hidden"
+    ],
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "dispellable": "No",
+    "target_team": "Enemy",
+    "target_type": [
+      "Hero",
+      "Basic"
+    ],
+    "attrib": [
+      {
+        "key": "radius",
+        "header": "RADIUS:",
+        "value": "350",
+        "generated": true
+      },
+      {
+        "key": "engorge_duration",
+        "header": "ENGORGE DURATION:",
+        "value": "2",
+        "generated": true
+      },
+      {
+        "key": "engorge_damage",
+        "header": "ENGORGE DAMAGE:",
+        "value": [
+          "150",
+          "225",
+          "300"
+        ],
+        "generated": true
+      },
+      {
+        "key": "engorge_madness",
+        "header": "ENGORGE MADNESS:",
+        "value": "25",
+        "generated": true
+      },
+      {
+        "key": "knockback_reduction",
+        "header": "KNOCKBACK REDUCTION:",
+        "value": "40",
+        "generated": true
+      },
+      {
+        "key": "knockback_enemy_angle_variance",
+        "header": "KNOCKBACK ENEMY ANGLE VARIANCE:",
+        "value": "60",
+        "generated": true
+      },
+      {
+        "key": "knockback_enemy_duration",
+        "header": "KNOCKBACK ENEMY DURATION:",
+        "value": "0.5",
+        "generated": true
+      },
+      {
+        "key": "knockback_enemy_distance",
+        "header": "KNOCKBACK ENEMY DISTANCE:",
+        "value": "250",
+        "generated": true
+      },
+      {
+        "key": "knockback_enemy_height",
+        "header": "KNOCKBACK ENEMY HEIGHT:",
+        "value": "300",
+        "generated": true
+      },
+      {
+        "key": "knockback_magnitude_variance",
+        "header": "KNOCKBACK MAGNITUDE VARIANCE:",
+        "value": "0.6",
+        "generated": true
+      },
+      {
+        "key": "modelscale",
+        "header": "MODELSCALE:",
+        "value": "30",
+        "generated": true
+      },
+      {
+        "key": "break_distance",
+        "header": "BREAK DISTANCE:",
+        "value": "425",
+        "generated": true
+      },
+      {
+        "key": "shield_per_hero",
+        "header": "SHIELD PER HERO:",
+        "value": "0",
+        "generated": true
+      }
+    ],
+    "lore": "Gather not in multitude before the wandering hunger, for thousands shall suffice it no more than one.",
+    "mc": "100",
+    "cd": [
+      "13",
+      "9",
+      "5"
+    ],
+    "img": "/apps/dota2/images/dota_react/abilities/bex_engorge.png"
+  },
+  "bex_cosmic_horrors": {
+    "dname": "Cosmic Horrors",
+    "behavior": [
+      "Point Target",
+      "AOE"
+    ],
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "dispellable": "Yes",
+    "attrib": [
+      {
+        "key": "projectile_width",
+        "header": "PROJECTILE WIDTH:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "min_range",
+        "header": "MIN RANGE:",
+        "value": "200",
+        "generated": true
+      },
+      {
+        "key": "projectile_travel_time",
+        "header": "PROJECTILE TRAVEL TIME:",
+        "value": "0.75",
+        "generated": true
+      },
+      {
+        "key": "secondary_projectile_time_min",
+        "header": "SECONDARY PROJECTILE TIME MIN:",
+        "value": "0.3",
+        "generated": true
+      },
+      {
+        "key": "secondary_projectile_time_max",
+        "header": "SECONDARY PROJECTILE TIME MAX:",
+        "value": "0.7",
+        "generated": true
+      },
+      {
+        "key": "horror_split_range_min",
+        "header": "HORROR SPLIT RANGE MIN:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "horror_split_range_max",
+        "header": "HORROR SPLIT RANGE MAX:",
+        "value": "250",
+        "generated": true
+      },
+      {
+        "key": "horror_eject_range_min",
+        "header": "HORROR EJECT RANGE MIN:",
+        "value": "250",
+        "generated": true
+      },
+      {
+        "key": "horror_eject_range_max",
+        "header": "HORROR EJECT RANGE MAX:",
+        "value": "400",
+        "generated": true
+      },
+      {
+        "key": "horror_overshoot_range",
+        "header": "HORROR OVERSHOOT RANGE:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "projectile_vision",
+        "header": "PROJECTILE VISION:",
+        "value": "400",
+        "generated": true
+      },
+      {
+        "key": "impact_radius",
+        "header": "IMPACT RADIUS:",
+        "value": "275",
+        "generated": true
+      },
+      {
+        "key": "impact_damage",
+        "header": "IMPACT DAMAGE:",
+        "value": [
+          "50",
+          "75",
+          "100",
+          "125"
+        ],
+        "generated": true
+      },
+      {
+        "key": "impact_madness",
+        "header": "IMPACT MADNESS:",
+        "value": "8",
+        "generated": true
+      },
+      {
+        "key": "root_duration",
+        "header": "ROOT DURATION:",
+        "value": [
+          "1",
+          "1.5",
+          "2",
+          "2.5"
+        ],
+        "generated": true
+      },
+      {
+        "key": "horrors_per_hero",
+        "header": "HORRORS PER HERO:",
+        "value": "1",
+        "generated": true
+      },
+      {
+        "key": "horror_split_on_death",
+        "header": "HORROR SPLIT ON DEATH:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "horror_health",
+        "header": "HORROR HEALTH:",
+        "value": [
+          "110",
+          "160",
+          "210",
+          "260"
+        ],
+        "generated": true
+      },
+      {
+        "key": "horror_lesser_health_percent",
+        "header": "HORROR LESSER HEALTH PERCENT:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "horror_resistance_share_percent",
+        "header": "HORROR RESISTANCE SHARE PERCENT:",
+        "value": "50",
+        "generated": true
+      },
+      {
+        "key": "horror_damage_tooltip",
+        "header": "HORROR DAMAGE TOOLTIP:",
+        "value": [
+          "18",
+          "24",
+          "30",
+          "36"
+        ],
+        "generated": true
+      },
+      {
+        "key": "horror_damage_min",
+        "header": "HORROR DAMAGE MIN:",
+        "value": [
+          "16",
+          "22",
+          "28",
+          "34"
+        ],
+        "generated": true
+      },
+      {
+        "key": "horror_damage_max",
+        "header": "HORROR DAMAGE MAX:",
+        "value": [
+          "20",
+          "26",
+          "32",
+          "38"
+        ],
+        "generated": true
+      },
+      {
+        "key": "horror_lesser_damage_percent",
+        "header": "HORROR LESSER DAMAGE PERCENT:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "horror_xp_bounty",
+        "header": "HORROR XP BOUNTY:",
+        "value": "5",
+        "generated": true
+      },
+      {
+        "key": "horror_gold_bounty_min",
+        "header": "HORROR GOLD BOUNTY MIN:",
+        "value": "8",
+        "generated": true
+      },
+      {
+        "key": "horror_gold_bounty_max",
+        "header": "HORROR GOLD BOUNTY MAX:",
+        "value": "10",
+        "generated": true
+      },
+      {
+        "key": "horror_lesser_bounty_percent",
+        "header": "HORROR LESSER BOUNTY PERCENT:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "horror_speed",
+        "header": "HORROR SPEED:",
+        "value": [
+          "350",
+          "360",
+          "370",
+          "380"
+        ],
+        "generated": true
+      },
+      {
+        "key": "horror_attack_speed",
+        "header": "HORROR ATTACK SPEED:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "horror_lifetime",
+        "header": "HORROR LIFETIME:",
+        "value": "14",
+        "generated": true
+      },
+      {
+        "key": "horror_search_radius",
+        "header": "HORROR SEARCH RADIUS:",
+        "value": "2000",
+        "generated": true
+      },
+      {
+        "key": "madness_on_hit",
+        "header": "MADNESS ON HIT:",
+        "value": "4",
+        "generated": true
+      },
+      {
+        "key": "horror_lesser_madness_on_hit",
+        "header": "HORROR LESSER MADNESS ON HIT:",
+        "value": "2",
+        "generated": true
+      },
+      {
+        "key": "building_damage_multiplier",
+        "header": "BUILDING DAMAGE MULTIPLIER:",
+        "value": "25",
+        "generated": true
+      }
+    ],
+    "mc": [
+      "90",
+      "110",
+      "130",
+      "150"
+    ],
+    "cd": "16",
+    "img": "/apps/dota2/images/dota_react/abilities/bex_cosmic_horrors.png"
+  },
+  "bex_cosmic_horrors_unit": {
+    "dname": "Cosmic Horror",
+    "behavior": "Hidden",
+    "attrib": [],
+    "mc": "0",
+    "img": "/apps/dota2/images/dota_react/abilities/bex_cosmic_horrors_unit.png"
+  },
+  "bex_eldritch_grasp": {
+    "dname": "Eldritch Grasp",
+    "behavior": [
+      "Unit Target",
+      "AOE"
+    ],
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "dispellable": "No",
+    "target_team": "Friendly",
+    "target_type": [
+      "Hero",
+      "Basic",
+      "Building"
+    ],
+    "attrib": [
+      {
+        "key": "think_interval",
+        "header": "THINK INTERVAL:",
+        "value": "0.1",
+        "generated": true
+      },
+      {
+        "key": "duration",
+        "header": "DURATION:",
+        "value": "3",
+        "generated": true
+      },
+      {
+        "key": "tentacle_range",
+        "header": "TENTACLE RANGE:",
+        "value": [
+          "425",
+          "475",
+          "525",
+          "575"
+        ],
+        "generated": true
+      },
+      {
+        "key": "latch_range",
+        "header": "LATCH RANGE:",
+        "value": [
+          "650",
+          "700",
+          "750",
+          "800"
+        ],
+        "generated": true
+      },
+      {
+        "key": "damage_per_second",
+        "header": "DAMAGE PER SECOND:",
+        "value": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "generated": true
+      },
+      {
+        "key": "madness_per_second",
+        "header": "MADNESS PER SECOND:",
+        "value": "4",
+        "generated": true
+      },
+      {
+        "key": "latch_first_tick_delay",
+        "header": "LATCH FIRST TICK DELAY:",
+        "value": "0.25",
+        "generated": true
+      },
+      {
+        "key": "latch_tick_count",
+        "header": "LATCH TICK COUNT:",
+        "value": "6",
+        "generated": true
+      },
+      {
+        "key": "tentacle_pull_to_range",
+        "header": "TENTACLE PULL TO RANGE:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "pull_speed",
+        "header": "PULL SPEED:",
+        "value": "1800",
+        "generated": true
+      },
+      {
+        "key": "pull_damage",
+        "header": "PULL DAMAGE:",
+        "value": [
+          "60",
+          "90",
+          "120",
+          "150"
+        ],
+        "generated": true
+      },
+      {
+        "key": "pull_madness",
+        "header": "PULL MADNESS:",
+        "value": "14",
+        "generated": true
+      },
+      {
+        "key": "max_pull_time",
+        "header": "MAX PULL TIME:",
+        "value": "2",
+        "generated": true
+      },
+      {
+        "key": "stun_duration",
+        "header": "STUN DURATION:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "attackspeed_slow",
+        "header": "ATTACKSPEED SLOW:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "slow_pct",
+        "header": "SLOW PCT:",
+        "value": [
+          "25",
+          "30",
+          "35",
+          "40"
+        ],
+        "generated": true
+      },
+      {
+        "key": "pull_break_distance",
+        "header": "PULL BREAK DISTANCE:",
+        "value": "425",
+        "generated": true
+      }
+    ],
+    "mc": [
+      "80",
+      "90",
+      "100",
+      "110"
+    ],
+    "cd": [
+      "26",
+      "22",
+      "18",
+      "14"
+    ],
+    "img": "/apps/dota2/images/dota_react/abilities/bex_eldritch_grasp.png"
+  },
+  "bex_madness": {
+    "dname": "Mouth of Madness",
+    "is_innate": true,
+    "behavior": [
+      "Passive",
+      "Hidden"
+    ],
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "dispellable": "Strong Dispels Only",
+    "attrib": [
+      {
+        "key": "max_madness",
+        "header": "MAX MADNESS:",
+        "value": "100",
+        "generated": true
+      },
+      {
+        "key": "debuff_duration",
+        "header": "DEBUFF DURATION:",
+        "value": "2.5",
+        "generated": true
+      },
+      {
+        "key": "madness_recovery_delay",
+        "header": "MADNESS RECOVERY DELAY:",
+        "value": "6",
+        "generated": true
+      },
+      {
+        "key": "madness_recovery_rate",
+        "header": "MADNESS RECOVERY RATE:",
+        "value": "20",
+        "generated": true
+      },
+      {
+        "key": "madness_on_hit",
+        "header": "MADNESS ON HIT:",
+        "value": "5",
+        "generated": true
+      },
+      {
+        "key": "victim_madness_on_hit",
+        "header": "VICTIM MADNESS ON HIT:",
+        "value": "10",
+        "generated": true
+      },
+      {
+        "key": "force_attack_buffer",
+        "header": "FORCE ATTACK BUFFER:",
+        "value": "200",
+        "generated": true
+      },
+      {
+        "key": "attack_speed",
+        "header": "ATTACK SPEED:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "attack_range_bonus",
+        "header": "ATTACK RANGE BONUS:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "attack_damage_pct",
+        "header": "ATTACK DAMAGE PCT:",
+        "value": "35",
+        "generated": true
+      },
+      {
+        "key": "attack_range_min",
+        "header": "ATTACK RANGE MIN:",
+        "value": "600",
+        "generated": true
+      },
+      {
+        "key": "bonus_magic_damage",
+        "header": "BONUS MAGIC DAMAGE:",
+        "value": "20",
+        "generated": true
+      },
+      {
+        "key": "movement_speed_pct",
+        "header": "MOVEMENT SPEED PCT:",
+        "value": "35",
+        "generated": true
+      },
+      {
+        "key": "tick_interval",
+        "header": "TICK INTERVAL:",
+        "value": "0.05",
+        "generated": true
+      },
+      {
+        "key": "magic_resist_debuff_per_stack",
+        "header": "MAGIC RESIST DEBUFF PER STACK:",
+        "value": "0",
+        "generated": true
+      },
+      {
+        "key": "fake_self_attack_lifetime",
+        "header": "FAKE SELF ATTACK LIFETIME:",
+        "value": "0.8",
+        "generated": true
+      },
+      {
+        "key": "ability_draft_spell_damage_madness",
+        "header": "ABILITY DRAFT SPELL DAMAGE MADNESS:",
+        "value": "3",
+        "generated": true
+      },
+      {
+        "key": "display_overhead_numbers",
+        "header": "DISPLAY OVERHEAD NUMBERS:",
+        "value": "1",
+        "generated": true
+      },
+      {
+        "key": "display_health_bar_fx",
+        "header": "DISPLAY HEALTH BAR FX:",
+        "value": "1",
+        "generated": true
+      }
+    ],
+    "img": "/apps/dota2/images/dota_react/abilities/bex_madness.png"
+  },
+  "bex_tendril": {
+    "dname": "Tendril from Beyond",
+    "behavior": [
+      "Point Target",
+      "AOE",
+      "Hidden"
+    ],
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "attrib": [
+      {
+        "key": "tentacle_health",
+        "header": "TENTACLE HEALTH:",
+        "value": "60",
+        "generated": true
+      },
+      {
+        "key": "hits_to_destroy_tooltip",
+        "header": "HITS TO DESTROY TOOLTIP:",
+        "value": "15",
+        "generated": true
+      },
+      {
+        "key": "initial_cooldown",
+        "header": "INITIAL COOLDOWN:",
+        "value": "1.5",
+        "generated": true
+      },
+      {
+        "key": "attack_rate_tooltip",
+        "header": "ATTACK RATE TOOLTIP:",
+        "value": "1.5",
+        "generated": true
+      },
+      {
+        "key": "damage",
+        "header": "DAMAGE:",
+        "value": "350",
+        "generated": true
+      },
+      {
+        "key": "attack_range",
+        "header": "ATTACK RANGE:",
+        "value": "800",
+        "generated": true
+      },
+      {
+        "key": "madness_on_hit",
+        "header": "MADNESS ON HIT:",
+        "value": "15",
+        "generated": true
+      },
+      {
+        "key": "slow_duration",
+        "header": "SLOW DURATION:",
+        "value": "0.25",
+        "generated": true
+      },
+      {
+        "key": "slow_pct",
+        "header": "SLOW PCT:",
+        "value": "-100",
+        "generated": true
+      },
+      {
+        "key": "spawn_projectile_speed",
+        "header": "SPAWN PROJECTILE SPEED:",
+        "value": "2000",
+        "generated": true
+      }
+    ],
+    "lore": "Know that the greater part of Him abideth beyond the veil, and woe unto the realms should but a single finger pass through.",
+    "mc": "250",
+    "cd": "60",
+    "img": "/apps/dota2/images/dota_react/abilities/bex_tendril.png"
+  },
+  "bex_tendril_strike": {
+    "dname": "Tendril Slam",
+    "behavior": "Point Target",
+    "dmg_type": "Magical",
+    "bkbpierce": "No",
+    "target_team": "Enemy",
+    "target_type": [
+      "Hero",
+      "Basic"
+    ],
+    "attrib": [
+      {
+        "key": "strike_radius",
+        "header": "STRIKE RADIUS:",
+        "value": "150",
+        "generated": true
+      },
+      {
+        "key": "strike_cast_range",
+        "header": "STRIKE CAST RANGE:",
+        "value": "800",
+        "generated": true
+      }
+    ],
+    "mc": "0",
+    "cd": "1.5",
+    "img": "/apps/dota2/images/dota_react/abilities/bex_tendril_strike.png"
+  },
+  "special_bonus_unique_bex_howling_mass_cooldown": {
+    "dname": "-15s The Howling Mass Cooldown"
+  },
+  "special_bonus_unique_bex_horror_damage": {},
+  "special_bonus_unique_bex_horror_haste": {
+    "dname": "+100 Cosmic Horror Movespeed / +100 Attack Speed"
   },
   "special_bonus_unique_antimage_counterspell_reflect_duration": {
     "dname": "+25% Counterspell Reflected Spell Debuff Duration"
@@ -79690,6 +80863,24 @@
   "special_bonus_unique_largo_5": {
     "dname": "2x Frogstomp Stomps/Interval"
   },
+  "special_bonus_unique_bex_cosmic_horrors_cooldown": {
+    "dname": "-2s Cosmic Horrors Cooldown"
+  },
+  "special_bonus_unique_bex_eldritch_grasp_radius": {
+    "dname": "+50 Eldritch Grasp Radius"
+  },
+  "special_bonus_unique_bex_cosmic_horrors_health": {
+    "dname": "+175 Cosmic Horror Health"
+  },
+  "special_bonus_unique_bex_madness_magic_resist_debuff_per_stack": {
+    "dname": "-0.2% Magic Resist per Madness stack"
+  },
+  "special_bonus_unique_bex_engorge_shield_per_hero": {
+    "dname": "Engorge adds 350 Howling Mass barrier per hero"
+  },
+  "special_bonus_unique_bex_madness_debuff_duration": {
+    "dname": "+1.0s Madness Duration"
+  },
   "special_bonus_unique_spectre_haunt_cooldown": {
     "dname": "-{s:bonus_AbilityCooldown}s Haunt Cooldown"
   },
@@ -79854,6 +81045,12 @@
   },
   "special_bonus_unique_kez_grapple_lifesteal": {
     "dname": "25% Grappling Claw Lifesteal"
+  },
+  "special_bonus_unique_bex_howling_mass_status_resistance": {
+    "dname": "+20% The Howling Mass Status Resistance"
+  },
+  "special_bonus_unique_bex_howling_mass_shield_base": {
+    "dname": "+550 The Howling Mass Barrier"
   },
   "special_bonus_unique_clockwerk_6": {
     "dname": "Debuff Immunity Inside Power Cogs"
