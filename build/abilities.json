@@ -30984,7 +30984,7 @@
       "Hero",
       "Basic"
     ],
-    "desc": "Intensifies Viper's venom, adding an effect to his normal attack that applies a stacking movement speed slow and magic resistance deduction while dealing damage over time. Stacks up to 6 times.",
+    "desc": "Intensifies Viper's venom, adding an effect to his normal attack that applies a stacking movement speed slow and magic resistance reduction while dealing damage over time. Stacks up to 6 times.",
     "dmg": "0",
     "attrib": [
       {
@@ -39813,7 +39813,7 @@
       "Hero",
       "Basic"
     ],
-    "desc": "Jakiro chill his enemies with ice added to his attack, slowing movement for 5 seconds and increasing damage taken from Jakiro's attacks and abilities. This effect does not apply to buildings. Shares a cooldown with Liquid Fire.",
+    "desc": "Jakiro chills his enemies with ice added to his attack, slowing movement for 5 seconds and increasing damage taken from Jakiro's attacks and abilities. This effect does not apply to buildings. Shares a cooldown with Liquid Fire.",
     "attrib": [
       {
         "key": "movement_slow",
@@ -77934,11 +77934,7 @@
     ],
     "lore": "Gather not in multitude before the wandering hunger, for thousands shall suffice it no more than one.",
     "mc": "100",
-    "cd": [
-      "13",
-      "9",
-      "5"
-    ],
+    "cd": "30",
     "img": "/apps/dota2/images/dota_react/abilities/bex_engorge.png"
   },
   "bex_cosmic_horrors": {
