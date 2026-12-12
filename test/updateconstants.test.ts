@@ -4,9 +4,22 @@ import test from "node:test";
 import {
   abilityNameStrings,
   buildSpecialBonusLookup,
+  parseItemComponents,
   parseNameAliases,
   resolveSpecialBonusPlaceholders,
 } from "../tasks/util.ts";
+
+test("ignores empty recipe slots while preserving component order and quantities", () => {
+  assert.deepEqual(parseItemComponents("item_pers;item_ultimate_orb;"), [
+    "pers",
+    "ultimate_orb",
+  ]);
+  assert.deepEqual(
+    parseItemComponents("item_blade*;; item_gem ;item_blade; ;"),
+    ["blade", "gem", "blade"],
+  );
+  assert.equal(parseItemComponents(undefined), undefined);
+});
 
 test("splits hero name aliases on both separators the game uses", () => {
   assert.deepEqual(parseNameAliases("wr;Lyralei"), ["wr", "Lyralei"]);

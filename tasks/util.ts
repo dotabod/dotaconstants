@@ -35,6 +35,13 @@ export const parseNameAliases = (value?: string | string[]) =>
     .map((alias) => alias.trim())
     .filter(Boolean);
 
+export const parseItemComponents = (requirements?: string) =>
+  requirements
+    ?.split(";")
+    .map((item) => item.trim())
+    .filter(Boolean)
+    .map((item) => item.replace(/^item_/, "").replace(/\*$/, ""));
+
 export type SpecialBonusLookup = Record<string, Record<string, string>>;
 
 export const abilityNameStrings = (tokens: Record<string, string>) =>

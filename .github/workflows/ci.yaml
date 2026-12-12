@@ -24,6 +24,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: echo "D2VPKR_SHA=$(gh api repos/dotabuff/d2vpkr/commits/master --jq .sha)" >> "$GITHUB_ENV"
       - run: npm run build
+      - run: npm run check:items
       - name: Validate generated datasets
         run: |
           node --input-type=module <<'JS'
