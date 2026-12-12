@@ -53,6 +53,24 @@ test("imports numbered upgrades without flattening alternative recipes", () => {
   assert.deepEqual(validateItems(items), []);
 });
 
+test("ignores only retired unpurchasable placeholders, not active recipes", () => {
+  const items = { poor_mans_shield: { ...basic } };
+  const retired = {
+    IsObsolete: "1",
+    ItemPurchasable: "0",
+    ItemResult: "item_poor_mans_shield",
+    ItemRequirements: "",
+  };
+  applyItemRecipes(items, { item_recipe_poor_mans_shield: retired });
+  assert.deepEqual(items.poor_mans_shield, basic);
+  for (const override of [{ IsObsolete: "0" }, { ItemPurchasable: "1" }]) {
+    assert.throws(
+      () => applyItemRecipes(items, { recipe: { ...retired, ...override } }),
+      /ItemRequirements/,
+    );
+  }
+});
+
 test("rejects unusable requirements before marking the result as crafted", () => {
   for (const ItemRequirements of [
     undefined,

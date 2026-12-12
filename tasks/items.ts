@@ -68,6 +68,13 @@ export function applyItemRecipes(
   for (const [key, script] of Object.entries(scripts)) {
     if (!isRecord(script)) continue;
     const { ItemResult, ItemRequirements } = script;
+    // Valve leaves an empty placeholder for retired, unpurchasable recipes.
+    // Do not mark their results as crafted or discard historical components.
+    if (
+      script.IsObsolete === "1" &&
+      script.ItemPurchasable === "0" &&
+      ItemRequirements === ""
+    ) continue;
     // Non-recipes may have an empty ItemRequirements placeholder.
     if (!ItemResult && !ItemRequirements) continue;
     if (typeof ItemResult !== "string" || !ItemResult.trim()) {
