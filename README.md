@@ -65,6 +65,30 @@ import ITEMS from 'dotaconstants/build/items.json' assert { type: 'json' };
 * Create a new version: `npm version minor`
 * Publish to npm: `npm publish`
 
+## Check item data offline
+
+From a checkout with Node.js 22.18 or newer, run `npm run check:items`.
+It reads `build/items.json` and `build/item_ids.json` without fetching or
+writing anything. You can also check a local snapshot directly.
+
+```bash
+node tasks/check-items.ts path/to/items.json
+node tasks/check-items.ts path/to/items.json path/to/item_ids.json
+```
+
+The first command checks recipes alone. Basic items have `created: false`
+and `components: null`. Crafted items need a non-empty list of known item
+names. An ingredient can appear more than once. The second command also
+checks that each item ID maps back to its name. The ID table can include
+unavailable items and recipes omitted from the item data.
+
+Exit status 0 means the checks passed, 1 means invalid data, and 2 means
+bad arguments, unreadable files or invalid JSON. For a reported slot such
+as `items.sphere.components[2]`, inspect the third ingredient in the source
+recipe. A cycle lists the chain back to the repeated item. Fix the source
+or importer and regenerate through the normal build. The generator checks
+items before writing them, and pull request CI checks both files after the build.
+
 ## Dotabod fork maintenance
 
 `fetch.yaml` checks dotabuff/d2vpkr every hour and rebuilds when its source commit

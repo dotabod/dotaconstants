@@ -1,5 +1,11 @@
 import fs from "node:fs";
 import vdfparser from "vdf-parser";
+import {
+  applyItemRecipes,
+  buildItemIds,
+  legacyItemIds,
+  validateItems,
+} from "./items.ts";
 import { createSourceReader, gameSourceUrl } from "./source.ts";
 import {
   cleanupArray,
@@ -337,22 +343,11 @@ async function start() {
             items[key.replace(/^item_/, "")] = item;
           });
 
-        // Load recipes
-        Object.keys(scripts)
-          .filter(
-            (key) => scripts[key].ItemRequirements && scripts[key].ItemResult,
-          )
-          .forEach((key) => {
-            const result_key = scripts[key].ItemResult.replace(/^item_/, "");
-            items[result_key].components = scripts[key].ItemRequirements["01"]
-              ?.split(";")
-              .map((item) => item.replace(/^item_/, "").replace("*", ""));
-            items[result_key].created = true;
-          });
+        applyItemRecipes(items, scripts);
 
         //Manually Adding DiffBlade2 for match data prior to 7.07
         items["diffusal_blade_2"] = {
-          id: 196,
+          id: legacyItemIds.diffusal_blade_2,
           img: "/apps/dota2/images/dota_react/items/diffusal_blade_2.png?3",
           dname: "Diffusal Blade",
           qual: "artifact",
@@ -420,7 +415,7 @@ async function start() {
 
         //Manually added for match data prior to 7.07
         items["recipe_iron_talon"] = {
-          id: 238,
+          id: legacyItemIds.recipe_iron_talon,
           img: "/apps/dota2/images/dota_react/items/recipe.png?3",
           dname: "Iron Talon Recipe",
           cost: 125,
@@ -434,24 +429,18 @@ async function start() {
           created: false,
         };
 
+        const problems = validateItems(items, buildItemIds(idLookup));
+        if (problems.length) {
+          throw new Error(`Invalid item data:\n${problems.join("\n")}`);
+        }
         return items;
       },
     },
     {
       key: "item_ids",
       url: idsUrl,
-      transform: (respObj: any) => {
-        const data = respObj.DOTAAbilityIDs.ItemAbilities.Locked;
-        // Flip the keys and values
-        const itemIds: any = {};
-        Object.entries(data).forEach(([key, val]: [string, any]) => {
-          // Remove item_ prefix
-          itemIds[val] = key.replace("item_", "");
-        });
-        //manually adding DiffBlade2
-        itemIds[196] = "diffusal_blade_2";
-        return itemIds;
-      },
+      transform: (respObj: any) =>
+        buildItemIds(respObj.DOTAAbilityIDs.ItemAbilities.Locked),
     },
     {
       key: "abilities",
