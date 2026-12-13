@@ -1,6 +1,6 @@
 {
   "name": "dotaconstants",
-  "version": "10.8.33",
+  "version": "10.8.34",
   "description": "Constant data for Dota 2 applications",
   "exports": {
     ".": "./index.js",

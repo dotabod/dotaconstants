@@ -4388,8 +4388,7 @@
     "components": [
       "ring_of_tarrasque",
       "cloak",
-      "shawl",
-      ""
+      "shawl"
     ],
     "created": true,
     "charges": false
@@ -4477,8 +4476,7 @@
     "components": [
       "sobi_mask",
       "ring_of_protection",
-      "circlet",
-      ""
+      "circlet"
     ],
     "created": true,
     "charges": false
@@ -5381,6 +5379,10 @@
     "hc": false,
     "cd": 27,
     "lore": "A lesser wand that grows in power the longer it is used, it brings magic to the fingertips of the user.",
+    "components": [
+      "dagon",
+      "recipe_dagon"
+    ],
     "created": true,
     "charges": false
   },
@@ -5439,6 +5441,10 @@
     "hc": false,
     "cd": 27,
     "lore": "A lesser wand that grows in power the longer it is used, it brings magic to the fingertips of the user.",
+    "components": [
+      "dagon_2",
+      "recipe_dagon"
+    ],
     "created": true,
     "charges": false
   },
@@ -5497,6 +5503,10 @@
     "hc": false,
     "cd": 27,
     "lore": "A lesser wand that grows in power the longer it is used, it brings magic to the fingertips of the user.",
+    "components": [
+      "dagon_3",
+      "recipe_dagon"
+    ],
     "created": true,
     "charges": false
   },
@@ -5555,6 +5565,10 @@
     "hc": false,
     "cd": 27,
     "lore": "A lesser wand that grows in power the longer it is used, it brings magic to the fingertips of the user.",
+    "components": [
+      "dagon_4",
+      "recipe_dagon"
+    ],
     "created": true,
     "charges": false
   },
@@ -6580,8 +6594,7 @@
     "lore": "This magical sphere once protected one of the most famous heroes in history.",
     "components": [
       "pers",
-      "ultimate_orb",
-      ""
+      "ultimate_orb"
     ],
     "created": true,
     "charges": false
@@ -7176,8 +7189,7 @@
     "components": [
       "kaya",
       "sange",
-      "yasha",
-      ""
+      "yasha"
     ],
     "created": true,
     "charges": false
@@ -10481,8 +10493,7 @@
     "lore": "At the core of spellcraft are spectrums only the very gifted can sense.",
     "components": [
       "soul_booster",
-      "tiara_of_selemene",
-      ""
+      "tiara_of_selemene"
     ],
     "created": true,
     "charges": false
@@ -18930,8 +18941,7 @@
     "components": [
       "specialists_array",
       "dragon_lance",
-      "orb_of_venom",
-      ""
+      "orb_of_venom"
     ],
     "created": true,
     "charges": false
